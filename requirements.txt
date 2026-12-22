@@ -17,7 +17,7 @@ anyio==4.15.1
     #   watchfiles
 backoff==2.2.1
     # via langfuse
-certifi==2026.7.22
+certifi==2026.10.18
     # via
     #   httpcore
     #   httpx
